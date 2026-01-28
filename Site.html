@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<!--
+  ===========================
+  PORTFOLIO PERSONNEL
+  ===========================
+  Ce fichier est la structure complète de ton site.
+  Tu dois uniquement remplacer les parties entre "..." par tes informations.
+
+  Exemple :
+  NOM PRENOM → Jean Dupont
+  EMAIL → jean.dupont@gmail.com
+-->
+
+<html lang="fr" data-bs-theme="light">
+<head>
+  <!-- Encodage UTF-8 pour gérer tous les caractères -->
+  <meta charset="UTF-8">
+
+  <!-- Permet au site d’être responsive sur mobile -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Titre affiché dans l’onglet du navigateur -->
+  <title>TSAGUE ZANJIO CELESTE CLINTON – Portfolio</title>
+
+  <!-- Bootstrap : framework CSS pour la mise en page -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Ton fichier CSS personnel (à créer) -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Icônes (email, téléphone, GitHub, etc.) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Animations au scroll -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<!-- Menu de navigation fixé en haut -->
+<nav class="navbar navbar-expand-lg fixed-top bg-light shadow-sm">
+  <div class="container">
+    <!-- Ton nom / logo -->
+    <a class="navbar-brand fw-bold" href="#">NOM PRENOM</a>
+
+    <!-- Bouton hamburger pour mobile -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Liens de navigation -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <!-- Chaque lien renvoie vers une section grâce aux id -->
+        <li class="nav-item"><a class="nav-link" href="#accueil">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#competences">Compétences</a></li>
+        <li class="nav-item"><a class="nav-link" href="#formation">Formation</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projets">Projets</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO / ACCUEIL ================= -->
+<section id="accueil" class="vh-100 d-flex align-items-center text-center bg-primary text-white">
+  <div class="container" data-aos="fade-up">
+    <h1 class="display-4 fw-bold">Étudiant en classe préparatoire aux grandes écoles d'ingenieur 2e année </h1>
+    <p class="lead">
+      Recherche de stage en ... (date).<br>
+      Passionné par la Technologie et les sciences
+    </p>
+    <a href="#projets" class="btn btn-light btn-lg">Voir mes projets</a>
+  </div>
+</section>
+
+<!-- ================= À PROPOS ================= -->
+<section id="about" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4" data-aos="fade-up">À propos de moi</h2>
+
+    <!-- Texte principal de présentation -->
+    <p class="lead text-center" data-aos="fade-up" data-aos-delay="100">
+      Écris ici qui tu es, ton parcours, ce que tu aimes en informatique/mathématiques.
+    </p>
+
+    <!-- Informations rapides -->
+    <div class="text-center mt-3">
+      <p><i class="fas fa-map-marker-alt"></i> Ville : Douala </p>
+      <p><i class="fas fa-briefcase"></i> Disponible pour un stage à partir de ...</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= COMPÉTENCES ================= -->
+<section id="competences" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4" data-aos="fade-up">Compétences</h2>
+
+    <div class="row g-4">
+      <!-- Bloc 1 -->
+      <div class="col-md-4" data-aos="fade-up">
+        <div class="card p-3">
+          <h4>Langages</h4>
+          <ul>
+            <li>Python</li>
+            <li>C</li>
+            <li>C++</li>
+            <li>HTML / CSS</li>
+            <li>JavaScript</li>
+            <li>MIPS</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bloc 2 -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="card p-3">
+          <h4>Mathématiques</h4>
+          <ul>
+            <li>Algèbre linéaire</li>
+            <li>Analyse</li>
+            <li>Probabilités</li>
+            <li>Statistiques</li>
+            <li>Intégrales de Lebesgue</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bloc 3 -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="card p-3">
+          <h4>Outils</h4>
+          <ul>
+            <li>Git / GitHub</li>
+            <li>Linux</li>
+            <li>VS Code</li>
+            <li>Excel / Word / Power Point</li>
+            <li>Solidwork</li>
+            <li>Jupyter Notebook</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FORMATION ================= -->
+<section id="formation" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-4" data-aos="fade-up">Formation</h2>
+
+    <!-- Une formation = un bloc -->
+    <div class="mb-3">
+      <h5>Étudiant en classe préparatoire aux grandes écoles d'ingenieur 2e année</h5>
+      <p>Université  JFN Instute of Technologie, année 2025/2026</p>
+    </div>
+
+    <div class="mb-3">
+      <h5>Étudiant en classe préparatoire aux grandes écoles d'ingenieur 1er année </h5>
+      <p>Université  JFN Instute of Technologie, Année 2024/2025</p>
+    </div>
+
+    <div class="mb-3">
+      <h5>Baccalauréat Scientifique</h5>
+      <p>Complex scolaire Bilingue NAL, Année 2023/204</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJETS ================= -->
+<section id="projets" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4" data-aos="fade-up">Projets</h2>
+
+    <div class="row">
+      <div class="col-md-6" data-aos="fade-up">
+        <div class="card p-3">
+          <h4>Nom du projet</h4>
+          <p>Description du projet.</p>
+          <a href="https://github.com/Clinton-celseste" target="_blank" class="btn btn-outline-primary">
+            <i class="fab fa-github">GitHub</i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="py-5">
+  <div class="container text-center">
+    <h2 data-aos="fade-up">Contact</h2>
+    <p><i class="fas fa-envelope"></i> Email : celestezanjio@gmail.com</p>
+    <p><i class="fas fa-phone"></i> Téléphone : +237 654 41 49 15</p>
+    <p><i class="fab fa-linkedin"></i> LinkedIn : lien</p>
+    <p><i class="fab fa-github"></i> GitHub : <a href="https://github.com/ ">lien</a> </p>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-dark text-white text-center py-3">
+  <p>&copy; 2026 NOM PRENOM – Tous droits réservés</p>
+</footer>
+
+<!-- ================= SCRIPTS ================= -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+<script>
+  /* Active les animations AOS */
+  AOS.init({
+    duration: 800,
+    once: true
+  });
+</script>
+
+</body>
+</html>
